@@ -1,0 +1,8 @@
+[v2] side conditions OK (T = 4317/2500, K = 4, D = 7); tree 5829578 bytes
+REJECT: malformed tree (need=1, used 5829578 of 5829578 bytes)
+control=truncated status=1
+[v2] side conditions OK (T = 4317/2500, K = 4, D = 7); tree 1 bytes
+[v2] tree structure OK: 1 leaves tile the root box
+REJECT: a leaf box has exact bound >= T
+  failing leaf index (worker 0): 0
+control=collapsed status=1

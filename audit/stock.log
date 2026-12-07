@@ -1,0 +1,7 @@
+[v2] side conditions OK (T = 4317/2500, K = 4, D = 7); tree 5829579 bytes
+[v2] tree structure OK: 2914790 leaves tile the root box
+[v2] worker 0: 200000 leaves checked
+[v2] ACCEPT: every leaf has exact area bound < T = 4317/2500
+real 745.56
+user 1956.40
+sys 10.92

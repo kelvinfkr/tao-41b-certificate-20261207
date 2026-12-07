@@ -1,0 +1,9 @@
+referee grid scale=199393280, fence=5
+target improvement=1/5000; T-1/s=197/352500; T-1/c=309991/620000; T^2-2=6136489/6250000
+first corridor fence offsets=61504/18255,33135/19472
+corridor 2 needs (-100321/30000,100321/30000); outside-root overlap ceilings 401/240,401/240
+corridor 3 needs (-45742633/9127500,10201797/6085000); outside-root overlap ceilings 11963/7302,82919/48680
+corridor 4 needs (-45742633/9127500,10201797/6085000); outside-root overlap ceilings 11963/7302,82919/48680
+candidate raw SHA-256=e79d0a90ad2ed2181318eddd3bb5cc9b5e2a0b983fde0560033de098c54408d9; nodes=5829579, leaves=2914790, maximum depth=73, coordinate maxima=[12, 11, 10, 11, 10, 13, 12]
+public nodes=5267343, leaves=2633672; refined public leaves=138589
+REJECT swapped legal directions: wrong turn order or complementary angles

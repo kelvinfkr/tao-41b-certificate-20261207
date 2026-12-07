@@ -1,0 +1,63 @@
+{
+  "problem": "C41b (ambidextrous moving sofa) upper bound",
+  "T": "4317/2500",
+  "T_decimal": 1.7268,
+  "constraints": [
+    {
+      "type": "L",
+      "cos": "992/1217",
+      "sin": "705/1217"
+    },
+    {
+      "type": "R",
+      "cos": "705/1217",
+      "sin": "992/1217"
+    },
+    {
+      "type": "L",
+      "cos": "705/1217",
+      "sin": "992/1217"
+    },
+    {
+      "type": "R",
+      "cos": "992/1217",
+      "sin": "705/1217"
+    }
+  ],
+  "parameters": "p[0] = h_0 (corner height of corridor 0, whose corner x is fixed to 0); p[2k-1], p[2k] = x_k, h_k (outer-corner coordinates of corridor k)",
+  "root_box": [
+    [
+      "-1697/1217",
+      "1"
+    ],
+    [
+      "-17/5",
+      "17/5"
+    ],
+    [
+      "0",
+      "2914/1217"
+    ],
+    [
+      "-51/10",
+      "17/10"
+    ],
+    [
+      "-1697/1217",
+      "1"
+    ],
+    [
+      "-51/10",
+      "17/10"
+    ],
+    [
+      "0",
+      "2914/1217"
+    ]
+  ],
+  "tree_file": "tree.bin.gz",
+  "tree_encoding": "preorder bytes: 0 = leaf, d+1 = bisect coordinate d at its midpoint (lower half first)",
+  "tree_sha256": "b6972820a028f5452f2e9698aa75654c0c91068a5fe85989aaccc5a0382dda66",
+  "n_nodes": 5829579,
+  "n_leaves": 2914790
+}
